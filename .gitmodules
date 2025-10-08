@@ -1,0 +1,3 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/RanitManik/React-Vite-Tailwind-App-Template.git
